@@ -4,8 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f9fd">
-  <meta name="description" content="Turn confusing job descriptions into a clear, beginner-friendly skill plan.">
-  <title>Job Skill Decoder — Your next role, made clearer</title>
+  <meta name="description" content="Job Skill Decoder turns job descriptions into clear role summaries, skill priorities, and structured learning plans.">
+  <meta property="og:title" content="Job Skill Decoder">
+  <meta property="og:description" content="Understand roles, identify required skills, and build a practical career roadmap.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://job-skill-decoder.onrender.com/">
+  <title>Job Skill Decoder | Career Role and Skills Analysis</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233c5fe8'/%3E%3Cpath d='M7 8.5h11.8a5.2 5.2 0 0 1 0 10.4H12m3.1-4.6-4.6 4.6 4.6 4.6M24.8 8.6v14.8' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
@@ -16,7 +21,7 @@
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none"><path d="M7 8.5h11.8a5.2 5.2 0 0 1 0 10.4H12" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="m15.1 14.3-4.6 4.6 4.6 4.6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.8 8.6v14.8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" opacity=".48"/></svg>
         </span>
-        <span class="brand-copy"><strong>skill<span>decoder</span></strong><small>CAREER CLARITY, UNLOCKED</small></span>
+        <span class="brand-copy"><strong>skill<span>decoder</span></strong><small>CAREER ROLE INTELLIGENCE</small></span>
       </a>
 
       <div class="sidebar-label">WORKSPACE</div>
@@ -50,9 +55,9 @@
       <div class="sidebar-bottom">
         <div class="sidebar-tip">
           <div class="tip-spark" aria-hidden="true">✦</div>
-          <p class="tip-kicker">A LITTLE REMINDER</p>
-          <p class="tip-title">You don't need every skill on day one.</p>
-          <p class="tip-copy">Start with the essentials. Progress beats perfection.</p>
+          <p class="tip-kicker">CAREER PERSPECTIVE</p>
+          <p class="tip-title">Build capability in the right order.</p>
+          <p class="tip-copy">Start with essential skills and validate progress through practical work.</p>
         </div>
         <div class="sidebar-foot"><span class="online-dot"></span> Your plan saves on this device</div>
       </div>
@@ -66,25 +71,25 @@
           <button class="icon-button mobile-menu" id="mobileMenuButton" type="button" aria-label="Open navigation" aria-expanded="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
           </button>
-          <div class="breadcrumb"><span>STUDENT WORKSPACE</span><i>/</i><strong>JOB SKILL DECODER</strong></div>
+          <div class="breadcrumb"><span>CAREER WORKSPACE</span><i>/</i><strong>JOB SKILL DECODER</strong></div>
         </div>
         <div class="topbar-right">
           <div class="secure-status"><span class="status-dot"></span><span id="apiStatus">Demo ready</span></div>
-          <div class="avatar" aria-label="Student workspace">JD</div>
+          <div class="avatar" aria-label="Job Skill Decoder workspace">JD</div>
         </div>
       </header>
 
       <div class="page-wrap">
         <section class="hero-panel" id="overview">
           <div class="hero-copy">
-            <div class="eyebrow hero-eyebrow"><span class="sparkle">✦</span> YOUR CAREER, DECODED</div>
-            <h1>A clearer path to<br><span>your next role.</span></h1>
-            <p class="hero-description">Turn a job description into plain English, the skills that matter, and a learning plan you can actually follow.</p>
+            <div class="eyebrow hero-eyebrow"><span class="sparkle">✦</span> PROFESSIONAL ROLE ANALYSIS</div>
+            <h1>Understand the role.<br><span>Plan the next step.</span></h1>
+            <p class="hero-description">Convert a job description into a structured summary, prioritized skills, and a practical development roadmap.</p>
             <div class="hero-actions">
               <button class="button button-primary hero-primary" id="startButton" type="button">Decode a job description <span class="button-arrow">↗</span></button>
               <a class="text-link" href="#roadmap">Explore the roadmap <span>↓</span></a>
             </div>
-            <div class="hero-trust"><span class="tiny-check">✓</span> Beginner-friendly <span class="trust-separator">·</span> <span class="tiny-check">✓</span> No account needed</div>
+            <div class="hero-trust"><span class="tiny-check">✓</span> Clear explanations <span class="trust-separator">·</span> <span class="tiny-check">✓</span> No account required</div>
           </div>
           <div class="hero-art" aria-hidden="true">
             <div class="hero-glow"></div>
@@ -136,7 +141,7 @@
                 <li><span class="get-check">✓</span><span><strong>Skills that matter</strong><small>See essential, important & optional</small></span></li>
                 <li><span class="get-check">✓</span><span><strong>A learning roadmap</strong><small>Build confidence at your own pace</small></span></li>
               </ul>
-              <div class="mode-info"><span class="mode-info-dot"></span><span id="modeHint">Demo analysis is ready. Add a Gemini key for AI-powered results.</span></div>
+              <div class="mode-info"><span class="mode-info-dot"></span><span id="modeHint">AI analysis is available on the server.</span></div>
             </aside>
           </div>
         </section>
@@ -150,7 +155,7 @@
           <div id="resultsContent" class="results-content" aria-live="polite"></div>
         </section>
 
-        <footer class="page-footer"><span class="footer-brand-mark">✦</span><span>Made for your next move.</span><span class="footer-separator">·</span><span>Take the first step, then the next.</span><a href="#overview">Back to top ↑</a></footer>
+        <footer class="page-footer"><span class="footer-brand-mark">✦</span><span>Built for informed career decisions.</span><span class="footer-separator">·</span><span>Use analysis as a guide, not a guarantee.</span><a href="#overview">Back to top ↑</a></footer>
       </div>
     </main>
   </div>

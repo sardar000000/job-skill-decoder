@@ -556,7 +556,7 @@ function setApiStatus(text, mode) {
   const hint = $('#modeHint');
   if (status) status.textContent = text;
   if (hint) hint.textContent = mode === 'gemini'
-    ? 'Gemini is connected on the server. Your key never reaches this page.'
+    ? 'AI analysis is active. API credentials remain server-side.'
     : 'Gemini is not configured on the server.';
 }
 
