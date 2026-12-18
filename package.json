@@ -1,0 +1,13 @@
+{
+  "name": "job-skill-decoder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A student-friendly job description analyzer with a secure Gemini API backend and demo mode.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
